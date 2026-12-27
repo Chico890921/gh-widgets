@@ -238,7 +238,8 @@
       "tests/test_audit_shards.py": [
         0.4,
         1.59,
-        4.41
+        4.41,
+        0.5
       ],
       "tests/test_baseline.py": [
         0.28
@@ -277,7 +278,8 @@
       "tests/test_e2e_bench.py": [
         16.16,
         28.61,
-        28.5
+        28.5,
+        18.39
       ],
       "tests/test_extra_orgs.py": [
         0.03
@@ -288,7 +290,8 @@
       "tests/test_impact.py": [
         3.48,
         2.38,
-        4.62
+        4.62,
+        2.26
       ],
       "tests/test_impact_bots.py": [
         0.1
@@ -305,7 +308,8 @@
       "tests/test_impact_loc.py": [
         4.9,
         6.5,
-        9.44
+        9.44,
+        4.54
       ],
       "tests/test_impact_loc_coverage.py": [
         8.38,
@@ -470,7 +474,8 @@
         6.83,
         11.7,
         6.56,
-        12.03
+        12.03,
+        12.47
       ],
       "tests/test_extra_orgs.py": [
         0.03
@@ -491,7 +496,8 @@
         2.24
       ],
       "tests/test_impact_loc.py": [
-        3.7
+        3.7,
+        4.74
       ],
       "tests/test_impact_loc_coverage.py": [
         7.89,
@@ -1040,7 +1046,8 @@
         3.42,
         1.87,
         5.1,
-        1.87
+        1.87,
+        3.75
       ],
       "tests/test_counter_timeout.py": [
         0.0
