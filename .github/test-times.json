@@ -256,7 +256,8 @@
         5.3,
         8.43,
         3.54,
-        5.85
+        5.85,
+        2.18
       ],
       "tests/test_common.py": [
         0.3
@@ -269,7 +270,8 @@
         5.53,
         9.53,
         4.01,
-        6.15
+        6.15,
+        2.73
       ],
       "tests/test_counter_timeout.py": [
         6.56
@@ -282,7 +284,8 @@
         16.16,
         28.61,
         28.5,
-        18.39
+        18.39,
+        16.47
       ],
       "tests/test_extra_orgs.py": [
         0.03
@@ -312,7 +315,8 @@
         4.9,
         6.5,
         9.44,
-        4.54
+        4.54,
+        4.1
       ],
       "tests/test_impact_loc_coverage.py": [
         8.38,
@@ -353,7 +357,8 @@
       ],
       "tests/test_ratchet_push_delivery.py": [
         13.51,
-        17.02
+        17.02,
+        10.63
       ],
       "tests/test_ratchet_staging.py": [
         1.89
@@ -385,12 +390,14 @@
       ],
       "tests/test_speed_ratchet.py": [
         10.79,
-        16.07
+        16.07,
+        9.36
       ],
       "tests/test_speed_seeding.py": [
         2.01,
         3.42,
-        4.57
+        4.57,
+        1.87
       ],
       "tests/test_speed_text.py": [
         0.01
@@ -399,7 +406,8 @@
         29.83,
         51.12,
         66.66,
-        35.74
+        35.74,
+        27.77
       ],
       "tests/test_stars.py": [
         0.36
@@ -412,7 +420,8 @@
       ],
       "tests/test_timing.py": [
         0.93,
-        2.63
+        2.63,
+        0.75
       ],
       "tests/test_unit_runner.py": [
         0.0
@@ -664,7 +673,8 @@
       "tests/test_counter.py": [
         2.77,
         4.19,
-        4.49
+        4.49,
+        2.97
       ],
       "tests/test_counter_timeout.py": [
         6.26
@@ -781,7 +791,8 @@
         6.74,
         10.4,
         5.92,
-        10.52
+        10.52,
+        10.85
       ],
       "tests/test_speed_seeding.py": [
         2.03,
@@ -852,7 +863,8 @@
         4.9,
         2.63,
         2.48,
-        4.74
+        4.74,
+        2.85
       ],
       "tests/test_common.py": [
         0.74
@@ -918,7 +930,8 @@
         3.99,
         3.04,
         4.47,
-        3.27
+        3.27,
+        3.47
       ],
       "tests/test_impact_loc_coverage.py": [
         12.38,
@@ -998,7 +1011,8 @@
         1.08,
         5.1,
         0.75,
-        7.28
+        7.28,
+        1.43
       ],
       "tests/test_score_growers.py": [
         0.98
@@ -1084,7 +1098,8 @@
         5.57,
         2.14,
         4.34,
-        2.29
+        2.29,
+        4.52
       ],
       "tests/test_common.py": [
         0.57
@@ -1098,7 +1113,8 @@
         5.1,
         1.87,
         3.75,
-        1.9
+        1.9,
+        3.72
       ],
       "tests/test_counter_timeout.py": [
         0.0
@@ -1151,7 +1167,8 @@
         4.55,
         3.07,
         3.7,
-        44.2
+        44.2,
+        4.45
       ],
       "tests/test_impact_loc_coverage.py": [
         11.4,
@@ -1234,7 +1251,8 @@
         3.62,
         2.28,
         4.79,
-        2.58
+        2.58,
+        4.11
       ],
       "tests/test_speed_seeding.py": [
         0.31
